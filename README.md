@@ -13,3 +13,13 @@
 | previous | zdep-platform `c4e1941` | 2026-11-12 | `9a8edc5f833fec29259b0cd2324d22176e39049a581e624731a04a0edb8246a1` |
 | previous | zdep-platform `4c9b06e` | 2026-11-12 | `65afc8ce749530b38747fa869e87406ee7bc8c0a291b521c261ea2fbafb4c091` |
 | previous | zdep-platform `4e9e678` | 2026-10-20 | `e9497b25b99bd408ce2fb78737ea3fc3a6c8487e88a35a48963b1f06d4b8b5f6` |
+
+# Warthog Motors: Android app
+
+**Download:** [warthog-motors.apk](https://github.com/COURAGEOUS1234/zdep-app/raw/main/warthog-motors.apk) (~4 MB)
+
+For workshop staff and customers. Installs as **Warthog Motors**. Newer builds install over it.
+
+| Build | Date | SHA-256 |
+|---|---|---|
+| 1.0.7 | 2026-12-29 | `d8b98eb740199ffae36b1ebd21bfb5a76d3f74db8a461f5a8c61db4b7e581c39` |
