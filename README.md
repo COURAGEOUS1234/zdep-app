@@ -22,5 +22,6 @@ For workshop staff and customers. Installs as **Warthog Motors**. Newer builds i
 
 | Build | Date | SHA-256 |
 |---|---|---|
+| 1.0.11 | 2026-12-30 | `53e5dc2927257d0f9773fa19f1657dcb0d6506ab08f1f7a7eaab7f63e9a216eb` |
 | 1.0.9 | 2026-12-30 | `d962b0b4b75dca866fcca50bb8302396ba5d34610f66c69dd88e095237ef04f2` |
 | 1.0.7 | 2026-12-29 | `d8b98eb740199ffae36b1ebd21bfb5a76d3f74db8a461f5a8c61db4b7e581c39` |
